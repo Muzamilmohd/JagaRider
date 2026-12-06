@@ -96,5 +96,8 @@ the Google email if you connected one. Rides, garage and trophies stored on your
 Kept because they are anonymous and write-once by design: the clan number already assigned for the current month,
 the anonymous monthly results archive, and anonymous rider reports.
 
+**Delete some data, keep the account:** turn off "Join" in a group or Grand Prix to delete your summary and km
+stats there; leave a group to delete your entry in it; tap "Stop" sharing to delete your shared location.
+
 **Without the app:** email **ahmadmuzamilmohd@gmail.com** with the subject "Delete JagaRide account" and the
 rider name and bike name you use in the app, so we can find your record. We delete the data listed above within 30 days.
